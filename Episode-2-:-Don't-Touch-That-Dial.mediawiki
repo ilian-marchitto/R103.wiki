@@ -34,3 +34,16 @@ Entre tout cela, il va avoir un annonce publicitaire d'un horloge appellé le "S
 Puis on commence a voir le Show de talents, oú Wanda va faire son acte de magie avec Vision oú il va faire plusieurs choses avec ces pouvoirs mais Wanda va montrer "comment ils ont fait cela" en ajoutent des elements avec de la magie, apres avoir fini Wanda va reparer Vision avec de la magie et puis ils vont essayer de s'echaper mais Dottie va les voir et dire qu'ils ont gagné le show.
 
 Finalement ils vont arriver chez eux entrain de discuter et Wanda va magiquement étre en saint, puis il va avoir un bruit dehors, les deux vont sortir pour voir qu'il y a une personne entrain de sortir du sous-sol, Wanda va dire "non" et la serie va aller en arrier et finir avec la serie qui change de noir et blanc a avoir de la couleur.
+
+
+<div style="display: flex; justify-content: space-between; padding: 10px 0;">
+        <div style="text-align: left;">
+            [[Episode 4|← Page précédente]]
+        </div>
+        <div style="text-align: right;">
+            [[Episode 6|Page suivante →]]
+        </div>
+        <div style="text-align: center;">
+            [[Page d'accueil|Page d'accueil]]
+        </div>
+</div>
