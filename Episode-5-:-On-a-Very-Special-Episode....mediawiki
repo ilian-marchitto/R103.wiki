@@ -61,7 +61,7 @@ En somme, cet épisode mélange brillamment les styles de sitcom avec des enjeux
             [[Episode 4 : We interrupt this program|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 6|Page suivante →]]
+            [[Episode 6 : All-New Halloween Spooktacular!|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
