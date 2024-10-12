@@ -64,5 +64,8 @@ En somme, cet épisode mélange brillamment les styles de sitcom avec des enjeux
     <div style="text-align: right;">
         [[Episode 1|Page suivante →]]
     </div>
+    <div style="text-align: center;">
+        [[Page d'accueil|Page d'accueil]]
+    </div>
 </div>
 
