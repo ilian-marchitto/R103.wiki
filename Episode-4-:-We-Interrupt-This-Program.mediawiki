@@ -45,7 +45,7 @@ L'épisode se termine avec Monica, de retour dans le monde réel, allongée dans
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: left;">
-            [[Episode 3|← Page précédente]]
+            [[Episode 3 : Now in Colour|← Page précédente]]
         </div>
         <div style="text-align: right;">
             [[Episode 5|Page suivante →]]
