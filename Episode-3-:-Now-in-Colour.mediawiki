@@ -25,7 +25,7 @@
             [[Episode 2 : Don't Touch That Dial|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 4|Page suivante →]]
+            [[Episode 4 : We interrupt this program|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
