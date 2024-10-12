@@ -36,7 +36,7 @@ Finallement M. et Mme. Hart vont partir a cause de l'heure et l'episode va finir
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: right;">
-            [[Episode 2:|Page suivante →]]
+            [[Episode 2 : Don't Touch That Dial|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
