@@ -38,10 +38,10 @@ Finalement ils vont arriver chez eux entrain de discuter et Wanda va magiquement
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: left;">
-            [[Episode 4|← Page précédente]]
+            [[Episode 1 : Filmed Before a Live Studio Audience|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 6|Page suivante →]]
+            [[Episode 3 : Now in Colour|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
