@@ -1,14 +1,22 @@
-# **Episode 2: Ne zappez pas**
+{| class="wikitable" align="right"
+|-
+! Nom de l'episode :
+! Don't Touch That Dial
+|-
+| Durée de l'episode
+| 33:41 minutes
+|-
+| Personnages principaux
+| Wanda, Vision, Agnes, Géraldine, Dottie
+|-
+| Époque
+| Les années 60's
+|-
+| Sitcom référence
+| Bewitched
+|}
 
-Durée de l'episode : 33:41
-
-## **Personages Principales**
-
-Wanda, Vision, Agnes, Géraldine, Dottie
-
-## **Resumé de l'episode**
-
-Cette episode va se baser en une sitcom noir et blanc des année 60's qui s'appelle "Bewitched". 
+==Resumé de l'episode==
 
 L'episode va commencer avec une tempête pendant la nuit, Wanda est brusquement réveillée en pleine nuit par des bruits provenant de l'extérieur.
 Vision va être reveillé a cause de Wanda que aussi va lui demander de regarder quesqu'il passe dehors et il va dire qu'il a seulement ses fleurs.
