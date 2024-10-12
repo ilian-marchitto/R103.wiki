@@ -1,0 +1,56 @@
+{| class="wikitable" align="right"
+|-
+! Nom :
+! We Interrupt This Program
+|-
+| Temps
+| 30 minutes d'épisode et 10 minutes de générique
+|-
+| Personnages principaux
+| Wanda, Vision, Agnès, Monica Rambeau
+|-
+| Époque
+| Acucune
+|-
+| Sitcom référence
+| Aucune
+|}
+
+L'épisode 4 de WandaVision rompt avec le style sitcom des épisodes précédents et se concentre principalement sur ce qui se passe à l'extérieur de Westview, offrant une perspective différente et expliquant certains mystères. Cet épisode est une plongée dans le monde réel, avec une approche plus classique du [https://fr.wikipedia.org/wiki/Univers_cin%C3%A9matographique_Marvel Marvel Cinematic Universe (MCU)].
+
+== Le retour de [https://www.marvel-cineverse.fr/pages/mcu/encyclopedie/personnages/monica-rambeau.html Monica Rambeau] : ==
+
+L’épisode s’ouvre sur un événement clé du MCU : [https://en.wikipedia.org/wiki/The_Blip le Blip]. Nous assistons à la réapparition de Monica Rambeau après avoir été effacée par Thanos dans [https://fr.wikipedia.org/wiki/Avengers:_Infinity_War Avengers: Infinity War]. Elle est revenue à la vie après que [https://fr.wikipedia.org/wiki/Hulk Hulk] a inversé le Snap dans Avengers: Endgame. La scène se déroule dans un hôpital, où Monica réapparaît soudainement à côté du lit de sa mère qu'elle pense sortie d'opération. Elle apprend rapidement que sa mère, [https://www.marvel-cineverse.fr/pages/mcu/encyclopedie/personnages/maria-rambeau.html Maria Rambeau], est décédée d’un cancer pendant son absence, il y a trois ans.
+
+Monica, bouleversée par la mort de sa mère et son retour soudain dans un monde qui a continué sans elle, revient à son travail au sein de [https://www.marvel-cineverse.fr/pages/mcu/encyclopedie/groupes/sword.html S.W.O.R.D] (Sentient Weapon Observation and Response Division). Monica découvre que son supérieur, Tyler Hayward, est maintenant le directeur de l'organisation. Il lui annonce qu'elle a été affectée à une mission au sol, un cas de disparition dans la ville de Westview, dans le New Jersey.
+
+== La disparition de Westview : ==
+
+Monica se rend à Westview et rencontre l’agent du FBI Jimmy Woo. Ils enquêtent ensemble sur la mystérieuse disparition de la ville. Jimmy informe Monica que Westview semble être totalement effacée de la mémoire des habitants environnants. Ceux qui vivent à proximité ne se souviennent pas de l'existence de la ville et ne comprennent même pas de quoi ils parlent lorsqu'ils mentionnent Westview. Il y a également un champ de force autour de la ville, empêchant quiconque d'y entrer ou de voir ce qui s'y passe à l'interieur.
+
+Malgré les avertissements, Monica s’approche du champ d’énergie. Elle touche la barrière et est soudainement aspirée dans l'univers de WandaVision. C’est ici que nous comprenons comment "Geraldine", le personnage que Monica jouait dans les épisodes précédents, est entrée dans la réalité de Westview.
+L'intervention de S.W.O.R.D. et Jimmy Woo :
+
+Après la disparition de Monica, S.W.O.R.D. installe une base autour de la ville de Westview pour enquêter sur ce phénomène. Ils recrutent plusieurs spécialistes, dont Darcy Lewis, astrophysicienne que l’on connaît des films Thor. Darcy découvre rapidement que la barrière de Westview émet des ondes électromagnétiques en lien avec la télévision des années 50-60, et elle parvient à capter un signal TV retransmettant ce qui se passe à l’intérieur de la ville.
+
+Darcy et Jimmy se rendent compte que Westview a été transformée en une sorte de sitcom rétro, où Wanda et Vision jouent des rôles principaux. Ils regardent les épisodes de cette sitcom avec confusion et commencent à réaliser que quelque chose de grave se cache derrière cette façade légère. Ils identifient les habitants de Westview, qui étaient des personnes réelles, mais qui semblent maintenant être des personnages jouant dans ce "show" involontairement.
+
+S.W.O.R.D. essaie de communiquer avec Wanda à travers la barrière, notamment en envoyant des drones et en faisant parler Jimmy Woo à travers une radio, une scène que l’on avait déjà vue dans l'épisode 2 lorsque Wanda entendait une voix lui demandant "Wanda, qui vous fait ça ?". Cependant, leurs tentatives échouent.
+
+== La vérité derrière "Geraldine" : ==
+
+En parallèle, nous revenons à la fin de l’épisode 3, où Monica (sous l’apparence de Geraldine) mentionne Ultron à Wanda, brisant le décor de la sitcom parfaite. Wanda, qui devient méfiante, réalise que Geraldine ne fait pas partie de son monde créé. Elle confronte Monica et finit par la projeter hors de Westview avec ses pouvoirs, la renvoyant à travers la barrière. Cela confirme que Wanda est consciente de la situation et qu’elle exerce un contrôle immense sur la ville et ses habitants.
+
+L'épisode se termine avec Monica, de retour dans le monde réel, allongée dans l'herbe après avoir été éjectée de Westview. Lorsque les agents de S.W.O.R.D. se précipitent vers elle, elle déclare avec certitude : "C’est Wanda." Monica affirme ainsi que Wanda est responsable de cette situation.
+
+<div style="display: flex; justify-content: space-between; padding: 10px 0;">
+        <div style="text-align: left;">
+            [[Episode 3|← Page précédente]]
+        </div>
+        <div style="text-align: right;">
+            [[Episode 5|Page suivante →]]
+        </div>
+        <div style="text-align: center;">
+            [[Page d'accueil|Page d'accueil]]
+        </div>
+</div>
