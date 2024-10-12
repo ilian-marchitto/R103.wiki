@@ -62,7 +62,7 @@ L'épisode se termine sur une scène dramatique où le Hex continue de grandir, 
             [[Episode 5 : On a Very Special Episode...|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 7|Page suivante →]]
+            [[Episode 7 : Breaking the Fourth Wall|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
