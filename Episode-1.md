@@ -1,8 +1,7 @@
-# **Episode 1: Filmé devant public**
 {| class="wikitable" align="right"
 |-
 ! Nom de l'episode :
-! We Interrupt This Program
+! Filmed Before a Live Studio Audience
 |-
 | Durée de l'episode
 | 26:33 minutes
