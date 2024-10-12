@@ -1,4 +1,4 @@
-# **Episode 3: On passe à la couleur**
+# **Episode 3: **
 
 Durée de l'episode : 
 
