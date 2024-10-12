@@ -59,7 +59,7 @@ L'épisode se termine sur une scène dramatique où le Hex continue de grandir, 
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: left;">
-            [[Episode 5 : |← Page précédente]]
+            [[Episode 5 : On a Very Special Episode...|← Page précédente]]
         </div>
         <div style="text-align: right;">
             [[Episode 7|Page suivante →]]
