@@ -1,10 +1,21 @@
 # **Episode 1: Filmé devant public**
-
-Durée de l'episode : 26:33 mins
-
-## **Personnages Principales**
-
-Wanda Maximov, Vision, Agnes, M. Hart, Mme. Hart
+{| class="wikitable" align="right"
+|-
+! Nom de l'episode :
+! We Interrupt This Program
+|-
+| Durée de l'episode
+| 26:33 minutes
+|-
+| Personnages principaux
+| Wanda Maximov, Vision, Agnes, M. Hart, Mme. Hart
+|-
+| Époque
+| Acucune
+|-
+| Sitcom référence
+| Aucune
+|}
 
 ## **Resumé de l'episode**
 
