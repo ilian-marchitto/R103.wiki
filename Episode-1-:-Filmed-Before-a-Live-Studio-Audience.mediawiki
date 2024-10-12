@@ -35,11 +35,8 @@ Cela va faire une transition au moment oú Vision il arrive chez lui avec le Mon
 Finallement M. et Mme. Hart vont partir a cause de l'heure et l'episode va finir avec Wanda et Vision ensemble dans le canapé et entrain de créer des choses qu'une couple normalle va avoir, et puis Wanda et Vision vont voir a la camera pour que les credits commence, a la fin de cela on peut voir une tele et quelqu'un qui va fermer un petit agenda.
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
-        <div style="text-align: left;">
-            [[Episode 4|← Page précédente]]
-        </div>
         <div style="text-align: right;">
-            [[Episode 6|Page suivante →]]
+            [[Episode 2:|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
