@@ -48,7 +48,7 @@ L'épisode se termine avec Monica, de retour dans le monde réel, allongée dans
             [[Episode 3 : Now in Colour|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 5|Page suivante →]]
+            [[Episode 5 : On a Very Special Episode...|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
