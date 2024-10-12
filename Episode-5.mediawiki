@@ -56,8 +56,7 @@ Cet épisode approfondit le conflit interne de Wanda, qui semble à la fois cons
 L’arrivée d’Evan Peters en tant que Pietro est également un point marquant, car il introduit potentiellement le concept de multivers dans le MCU, en reliant les films X-Men de la Fox au MCU. Cela ouvre des perspectives intéressantes pour l’avenir du Marvel Cinematic Universe, notamment dans le contexte de films comme Doctor Strange in the Multiverse of Madness.
 
 En somme, cet épisode mélange brillamment les styles de sitcom avec des enjeux dramatiques et des révélations sur la manipulation de la réalité. Il marque une étape clé dans la compréhension des motivations de Wanda et l’implication plus large de son pouvoir sur l’univers du MCU.
-
-    <div style="display: flex; justify-content: space-between; padding: 10px 0;">
+<div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: left;">
             [[Episode 3|← Page précédente]]
         </div>
@@ -67,5 +66,5 @@ En somme, cet épisode mélange brillamment les styles de sitcom avec des enjeux
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
         </div>
-    </div>
+</div>
 
