@@ -1,0 +1,29 @@
+{| class="wikitable" align="right"
+|-
+! Nom :
+! *All-New Halloween Spooktacular!
+|-
+| Temps
+| 36 minutes d'épisode et 10 minutes de générique
+|-
+| Personnages principaux
+| Wanda, Vision, Agnès, Monica Rambeau, [https://fr.wikipedia.org/wiki/Vif-Argent_(comics) Pietro Maximoff] (frère de Wanda) Tommy et Billy
+|-
+| Époque
+| années 90-2000
+|-
+| Sitcom référence
+| [https://fr.wikipedia.org/wiki/Malcolm_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e) Malcolm] ou [https://fr.wikipedia.org/wiki/Modern_Family Modern Family]
+|}
+
+<div style="display: flex; justify-content: space-between; padding: 10px 0;">
+        <div style="text-align: left;">
+            [[Episode 5|← Page précédente]]
+        </div>
+        <div style="text-align: right;">
+            [[Episode 7|Page suivante →]]
+        </div>
+        <div style="text-align: center;">
+            [[Page d'accueil|Page d'accueil]]
+        </div>
+</div>
