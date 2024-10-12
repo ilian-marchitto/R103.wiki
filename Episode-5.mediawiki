@@ -57,15 +57,15 @@ L’arrivée d’Evan Peters en tant que Pietro est également un point marquant
 
 En somme, cet épisode mélange brillamment les styles de sitcom avec des enjeux dramatiques et des révélations sur la manipulation de la réalité. Il marque une étape clé dans la compréhension des motivations de Wanda et l’implication plus large de son pouvoir sur l’univers du MCU.
 
-<div style="display: flex; justify-content: space-between; padding: 10px 0;">
-    <div style="text-align: left;">
-        [[Episode 3|← Page précédente]]
+    <div style="display: flex; justify-content: space-between; padding: 10px 0;">
+        <div style="text-align: left;">
+            [[Episode 3|← Page précédente]]
+        </div>
+        <div style="text-align: right;">
+            [[Episode 1|Page suivante →]]
+        </div>
+        <div style="text-align: center;">
+            [[Page d'accueil|Page d'accueil]]
+        </div>
     </div>
-    <div style="text-align: right;">
-        [[Episode 1|Page suivante →]]
-    </div>
-    <div style="text-align: center;">
-        [[Page d'accueil|Page d'accueil]]
-    </div>
-</div>
 
