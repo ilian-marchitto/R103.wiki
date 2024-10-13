@@ -65,7 +65,7 @@ Dans la première scène post-générique de la série, Monica, qui enquêtait s
             [[Episode 6 : All‐New Halloween Spooktacular!|← Page précédente]]
         </div>
         <div style="text-align: right;">
-            [[Episode 8|Page suivante →]]
+            [[Episode 8 : Previously On|Page suivante →]]
         </div>
         <div style="text-align: center;">
             [[Page d'accueil|Page d'accueil]]
