@@ -41,17 +41,17 @@ WandaVision est une série hommage aux sitcoms classiques, mélangeant nostalgie
 {| class="wikitable" align="left"
 ! Résumés
 |-
-| https://github.com/ilian-marchitto/R103/wiki/Episode-1-:-Filmed-Before-a-Live-Studio-Audience Episode 1]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-1-:-Filmed-Before-a-Live-Studio-Audience Episode 1]
 |-
-| https://github.com/ilian-marchitto/R103/wiki/Episode-2-:-Don't-Touch-That-Dial Episode 2]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-2-:-Don't-Touch-That-Dial Episode 2]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-3-:-Now-in-Colour 3]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-3-:-Now-in-Colour Episode 3]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-4 Episode 4]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-4-:-We-Interrupt-This-Program Episode 4]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-5 Episode 5]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-5-:-On-a-Very-Special-Episode... Episode 5]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-6 Episode 6]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-6-:-All%E2%80%90New-Halloween-Spooktacular! Episode 6]
 |-
 | [https://github.com/ilian-marchitto/R103/wiki/Episode-7 Episode 7]
 |-
