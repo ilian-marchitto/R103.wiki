@@ -41,11 +41,11 @@ WandaVision est une série hommage aux sitcoms classiques, mélangeant nostalgie
 {| class="wikitable" align="left"
 ! Résumés
 |-
-| https://github.com/ilian-marchitto/R103/wiki/Episode-1-:-Filmed-Before-a-Live-Studio-Audience]
+| https://github.com/ilian-marchitto/R103/wiki/Episode-1-:-Filmed-Before-a-Live-Studio-Audience Episode 1]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-2 Episode 2]
+| https://github.com/ilian-marchitto/R103/wiki/Episode-2-:-Don't-Touch-That-Dial Episode 2]
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-3 Episode 3]
+| [https://github.com/ilian-marchitto/R103/wiki/Episode-3-:-Now-in-Colour 3]
 |-
 | [https://github.com/ilian-marchitto/R103/wiki/Episode-4 Episode 4]
 |-
