@@ -7,7 +7,7 @@
 | 43:21 minutes
 |-
 | Personnages principaux
-| Wanda, Vision, Agatha Harkness
+| Wanda, Vision, Agatha Harkness, White Vision, Monica Rambeau
 |-
 | Époque
 | Les années 2010-20
@@ -17,6 +17,11 @@
 |}
 
 ==Résumé de l'episode==
+
+L'épisode commence avec Agatha tenant les enfants de Wanda en otages, puis Wanda tente d'attaquer Agatha mais cette dernière absorbe sa magie et lui dit que son pouvoir est d'absorber la magie des autres sorcières, ce qui fait que l'une des mains de Wanda reste sèche. Agatha tente de négocier avec Wanda pour qu'elle lui donne toute sa magie afin que la première la laisse seule à Westview.
+
+
+
 
 <div style="display: flex; justify-content: space-between; padding: 10px 0;">
         <div style="text-align: left;">
