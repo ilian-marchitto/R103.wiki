@@ -41,7 +41,7 @@ WandaVision est une série hommage aux sitcoms classiques, mélangeant nostalgie
 {| class="wikitable" align="left"
 ! Résumés
 |-
-| [https://github.com/ilian-marchitto/R103/wiki/Episode-1 Episode 1]
+| https://github.com/ilian-marchitto/R103/wiki/Episode-1-:-Filmed-Before-a-Live-Studio-Audience]
 |-
 | [https://github.com/ilian-marchitto/R103/wiki/Episode-2 Episode 2]
 |-
